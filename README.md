@@ -6,7 +6,7 @@ Week 6 Taskboard built from the class starter HTML, CSS and JavaScript scaffold.
 
 1. Open the project folder in a terminal with Docker running.
 2. Run `docker compose up -d`.
-3. Open http://localhost:8080.
+3. Open http://localhost:8090.
 4. To stop the server, run `docker compose down`.
 
 ## Features
